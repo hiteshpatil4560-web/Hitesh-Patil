@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hitesh Patil | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#07111f,#0b1f3a,#10284d);
+color:#fff;
+overflow:hidden;
+}
+
+header{
+position:fixed;
+top:20px;
+left:50%;
+transform:translateX(-50%);
+width:90%;
+padding:18px 45px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(18px);
+border:1px solid rgba(255,255,255,.15);
+border-radius:18px;
+z-index:100;
+box-shadow:0 15px 35px rgba(0,0,0,.25);
+}
+
+.logo{
+font-size:32px;
+font-weight:700;
+background:linear-gradient(90deg,#00d4ff,#4facfe);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+nav a{
+text-decoration:none;
+margin-left:28px;
+color:#fff;
+font-weight:500;
+transition:.3s;
+position:relative;
+}
+
+nav a::after{
+content:"";
+position:absolute;
+left:0;
+bottom:-6px;
+width:0;
+height:2px;
+background:#00d4ff;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00d4ff;
+}
+
+nav a:hover::after{
+width:100%;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:0 10%;
+}
+
+.content{
+max-width:650px;
+z-index:2;
+animation:fadeUp 1s ease;
+}
+
+.content h3{
+font-size:28px;
+font-weight:500;
+letter-spacing:3px;
+color:#00d4ff;
+}
+
+.content h1{
+font-size:72px;
+font-weight:700;
+line-height:1.1;
+margin:15px 0;
+background:linear-gradient(to right,#ffffff,#7ad7ff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.content p{
+font-size:24px;
+color:#c8d7ec;
+margin-bottom:45px;
+}
+
+.cv-btn{
+display:inline-block;
+padding:18px 60px;
+font-size:20px;
+font-weight:600;
+text-decoration:none;
+color:#fff;
+border-radius:50px;
+background:linear-gradient(135deg,#00c6ff,#0072ff);
+box-shadow:0 0 25px rgba(0,198,255,.5);
+transition:.4s;
+}
+
+.cv-btn:hover{
+transform:translateY(-6px) scale(1.05);
+box-shadow:0 0 40px rgba(0,198,255,.9);
+}
+
+.social{
+margin-top:50px;
+display:flex;
+gap:20px;
+}
+
+.social a{
+display:flex;
+justify-content:center;
+align-items:center;
+width:58px;
+height:58px;
+border-radius:50%;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(10px);
+border:1px solid rgba(255,255,255,.15);
+color:#fff;
+font-size:24px;
+text-decoration:none;
+transition:.35s;
+box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+
+.social a:hover{
+background:#00d4ff;
+transform:translateY(-8px) rotate(360deg);
+box-shadow:0 0 25px #00d4ff;
+}
+
+.shape{
+position:absolute;
+opacity:.25;
+animation:float 7s infinite ease-in-out;
+filter:blur(1px);
+}
+
+.circle{
+width:160px;
+height:160px;
+border-radius:50%;
+background:linear-gradient(#00d4ff,#0072ff);
+}
+
+.square{
+width:110px;
+height:110px;
+background:linear-gradient(#ff4b91,#ff8c42);
+transform:rotate(45deg);
+border-radius:20px;
+}
+
+.line{
+width:220px;
+height:10px;
+background:linear-gradient(90deg,#00d4ff,#4facfe);
+border-radius:20px;
+}
+
+.s1{
+top:8%;
+left:6%;
+}
+
+.s2{
+top:20%;
+right:10%;
+}
+
+.s3{
+bottom:10%;
+left:10%;
+}
+
+.s4{
+bottom:10%;
+right:6%;
+}
+
+@keyframes float{
+0%{
+transform:translateY(0px);
+}
+50%{
+transform:translateY(-30px);
+}
+100%{
+transform:translateY(0px);
+}
+}
+
+@keyframes fadeUp{
+0%{
+opacity:0;
+transform:translateY(40px);
+}
+100%{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@media(max-width:768px){
+
+body{
+overflow:auto;
+}
+
+header{
+width:95%;
+padding:15px 25px;
+}
+
+nav{
+display:none;
+}
+
+.hero{
+padding:0 25px;
+text-align:center;
+}
+
+.content h1{
+font-size:48px;
+}
+
+.content h3{
+font-size:22px;
+}
+
+.content p{
+font-size:18px;
+}
+
+.social{
+justify-content:center;
+}
+
+.cv-btn{
+padding:16px 45px;
+font-size:18px;
+}
+
+.circle{
+width:90px;
+height:90px;
+}
+
+.square{
+width:70px;
+height:70px;
+}
+
+.line{
+width:120px;
+}
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<div class="logo">Hitesh Patil</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Projects</a>
+<a href="#">Contact</a>
+</nav>
+</header>
+
+<div class="shape circle s1"></div>
+<div class="shape square s2"></div>
+<div class="shape line s3"></div>
+<div class="shape circle s4"></div>
+
+<section class="hero">
+
+<div class="content">
+
+<h3>HELLO, I'M</h3>
+
+<h1>HITESH PATIL</h1>
+
+<p>Web Developer</p>
+
+<!-- Download CV Button -->
+<a href="HiteshResume.pdf" target="_blank" class="cv-btn">
+DOWNLOAD CV
+</a>
+
+<div class="social">
+
+<a href="https://github.com/hiteshpatil4560-web" target="_blank">🖊️</a>
+
+<a href="https://www.linkedin.com/in/hitesh-patil-a55427371" target="_blank">💻</a>
+
+<a href="https://www.instagram.com/hitesh.d.patil?igsh=bHM5bXB5azFzYnEy" target="_blank">💼</a>
+
+
+
+
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html>
